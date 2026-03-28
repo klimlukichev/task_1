@@ -1,0 +1,1 @@
+<?php $filesInfo = ["/bitrix/templates/corp_services_gray/styles.css" => "17746884581052","/bitrix/templates/corp_services_gray/template_styles.css" => "17746884587017",]; ?>
